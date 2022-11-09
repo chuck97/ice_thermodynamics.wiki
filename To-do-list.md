@@ -19,7 +19,7 @@
 * Скомпилить статью "Ice Thermodynamics" в стандартном шаблоне RJNAMM (пример в "The suite of Taylor-Galerkin class schemes for ice transport on sphere implemented by the INMOST package") в Overleaf до 13.11.22 Vloden
 * Переписать скрипт animate, чтобы на вход принималось список пар (input folder, ice/snow prefix) до 16.11.22 Vloden
 * Провести валидацию Cpp и Python кода: сравнить вывод на одном холсте через animate: 1dice_freezing, 1dice_melting, 1dice_cycle до 16.11.22 Vloden
-* ~~Реализовать тест 1dice_cycle~~ и добавить радиацию во все остальные тесты до 10.11.22 Chuck
+* ~~Реализовать тест 1dice_cycle и добавить радиацию во все остальные тесты до 10.11.22 Chuck~~
 * Реализовать режим SeaIce1D_Snow0D до 16.11.22 Chuck
  
 
